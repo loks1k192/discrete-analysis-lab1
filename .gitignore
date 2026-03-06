@@ -1,0 +1,26 @@
+# Compiled binaries
+*.exe
+*.out
+*.o
+
+# Build directories
+build/
+bin/
+
+# LaTeX auxiliary files
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# IDE and editor files
+.vscode/
+.idea/
+*.user
+
+# Test data
+input.txt
+output.txt
